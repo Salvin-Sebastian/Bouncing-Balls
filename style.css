@@ -1,0 +1,75 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0d1117;
+  font-family: 'Outfit', sans-serif;
+  color: #c9d1d9;
+}
+
+canvas {
+  display: block;
+}
+
+.ui-container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(22, 27, 34, 0.8);
+  backdrop-filter: blur(10px);
+  padding: 20px 30px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+}
+
+.ui-container button {
+  pointer-events: auto;
+}
+
+h1 {
+  margin: 0 0 10px 0;
+  font-size: 1.8rem;
+  background: linear-gradient(90deg, #ff7b00, #ff0055);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.score {
+  font-size: 1.4rem;
+  margin: 10px 0;
+  font-weight: bold;
+}
+
+#ball-count {
+  color: #58a6ff;
+}
+
+.instructions {
+  font-size: 0.9rem;
+  color: #8b949e;
+  margin-bottom: 15px;
+}
+
+button {
+  background: linear-gradient(135deg, #238636, #2ea043);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s, box-shadow 0.2s;
+  font-family: inherit;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(46, 160, 67, 0.4);
+}
+
+button:active {
+  transform: translateY(0);
+}
